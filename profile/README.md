@@ -16,17 +16,22 @@ We build and maintain the websites and tools behind Stux.Music, the independent 
 
 ### Our Mission
 
-Stux.Music exists to release and promote independent music, starting with Stux Sharp, and to build the small set of tools that support it: artist websites, smart-link portals, holding pages and release-asset generators.
+Stux.Music exists to release and promote independent music, starting with Stux Sharp, and to build the small set of tools that support it: the Stux.Music Kit (Kit, Link, Site, Mail and Badge), artist websites, holding pages and release-asset generators.
 
 ### Our Projects
 
 | Project | What it is |
 |---|---|
-| 🎵 [Stux.Music Website](https://stux.music) | [stux.music](https://stux.music): the Stux.Music platform's own site. |
+| 🎵 [Stux.Music Website](https://stux.music) | [stux.music](https://stux.music): the home of Stux.Music, the independent music production company. |
+| 🧰 [Stux.Music Kit](https://kit.stux.music) | [kit.stux.music](https://kit.stux.music): the tools Stux.Music gives its artists, all in one place. |
+| 🔗 [Stux.Music Link](https://link.stux.music) | [link.stux.music](https://link.stux.music): smart links for every release, straight to the stores. |
+| 🌐 [Stux.Music Site](https://site.stux.music) | [site.stux.music](https://site.stux.music): websites for artists, on their own domains. |
+| ✉️ [Stux.Music Mail](https://mail.stux.music) | [mail.stux.music](https://mail.stux.music): email for artists, on their own domains. |
+| ✅ [Stux.Music Badge](https://badge.stux.music) | [badge.stux.music](https://badge.stux.music): a verified badge that proves an artist's page is really theirs. |
 | 🎤 [Stux.Music Artists](https://github.com/StuxMusic/Artists) | [artists.stux.music](https://artists.stux.music): the directory of Stux.Music's artists, with live status. |
 | 💓 [Stux.Music Status](https://github.com/StuxMusic/Status) | [status.stux.music](https://status.stux.music): live status of every Stux.Music site, checked regularly. |
 | 🎧 [StuxSharp.com](https://stuxsharp.com) | The official website of the artist Stux Sharp. |
-| 🔗 [Sharp.Stux.Music](https://sharp.stux.music) | The smart-link portal for Stux Sharp's releases. |
+| 🎶 [Sharp.Stux.Music](https://sharp.stux.music) | The smart-link portal for Stux Sharp's releases. |
 | 🎙️ [Stux.Music Artistpage](https://github.com/StuxMusic/artistpage) | The placeholder page a Stux.Music artist starts with until their own site is ready. |
 | ⏳ [Stux.Music Soonpage](https://github.com/StuxMusic/soonpage) | A "coming soon" holding page template. |
 | 🛠️ [Stux.Music Maintenancepage](https://github.com/StuxMusic/maintenancepage) | A maintenance holding page template. |
