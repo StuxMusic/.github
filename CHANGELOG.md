@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.16
+
+### Added
+
+- The Stux.Music Kit's five services in the projects table: Kit, Link, Site, Mail and Badge, each linking to its site
+
+### Changed
+
+- The Stux.Music Website row describes the new stux.music, the home of the independent music production company, and the mission names the Kit
+
 ## v26.11.15
 
 ### Added
